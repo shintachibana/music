@@ -10,8 +10,8 @@ Run with --write to update Program_Ranking.html, --check to just print.
 import re
 import sys
 
-REPO = "Berliner Philharmoniker"
-CONCERTS = f"{REPO}/Concerts_in_Japan.html"
+REPO = "Berliner_Philharmoniker_in_Japan"
+CONCERTS = f"{REPO}/Performances_in_Japan.html"
 RANKING = f"{REPO}/Program_Ranking.html"
 
 PLACEHOLDER_TOKENS = (

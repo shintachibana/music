@@ -7,8 +7,8 @@ writes the table body into Program_Ranking.html.
 import re
 import sys
 
-REPO = "Wiener Philharmoniker"
-CONCERTS = f"{REPO}/Concerts_in_Japan.html"
+REPO = "Wiener_Philharmoniker_in_Japan"
+CONCERTS = f"{REPO}/Performances_in_Japan.html"
 RANKING = f"{REPO}/Program_Ranking.html"
 
 PLACEHOLDER_TOKENS = (

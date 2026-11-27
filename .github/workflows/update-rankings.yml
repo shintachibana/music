@@ -4,8 +4,8 @@ on:
   push:
     branches: [main]
     paths:
-      - 'Berliner Philharmoniker/Concerts_in_Japan.html'
-      - 'Wiener Philharmoniker/Concerts_in_Japan.html'
+      - 'Berliner_Philharmoniker_in_Japan/Performances_in_Japan.html'
+      - 'Wiener_Philharmoniker_in_Japan/Performances_in_Japan.html'
       - 'conductor_counts.py'
       - 'wph_conductor_counts.py'
   workflow_dispatch:
@@ -34,8 +34,8 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add "Berliner Philharmoniker/Program_Ranking.html" \
-                  "Wiener Philharmoniker/Program_Ranking.html"
+          git add "Berliner_Philharmoniker_in_Japan/Program_Ranking.html" \
+                  "Wiener_Philharmoniker_in_Japan/Program_Ranking.html"
           if git diff --cached --quiet; then
             echo "Rankings already up to date — no commit needed."
           else
