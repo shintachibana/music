@@ -1,13 +1,8 @@
 name: Auto-refresh Program Rankings
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'Berliner_Philharmoniker_in_Japan/Performances_in_Japan.html'
-      - 'Wiener_Philharmoniker_in_Japan/Performances_in_Japan.html'
-      - 'conductor_counts.py'
-      - 'wph_conductor_counts.py'
+  # Automatic trigger disabled: the scripts currently regenerate the ranking
+  # pages without the ?work= count links, so run manually after fixing them.
   workflow_dispatch:
 
 jobs:
